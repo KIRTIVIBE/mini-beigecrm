@@ -1,0 +1,13 @@
+:root{--bg:#F5F2ED;--surface:#FFFDFB;--text:#27211C;--border:#E6E0D8;--primary:#A9532C;--ring:#E5BBA5;--error:#B8332B;--space-2:8px;--space-4:16px;--space-6:32px;--radius:12px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+.page{max-width:1100px;margin:auto;padding:var(--space-6)}
+button,input,select{font:inherit;min-height:44px;padding:0 var(--space-4);border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:inherit}
+:focus-visible{outline:3px solid var(--ring);border-color:var(--primary)}
+[aria-pressed="true"]{border-color:var(--primary)}
+nav{display:flex;gap:var(--space-2);flex-wrap:wrap;margin:var(--space-4) 0}
+.form,.form label{display:flex;flex-direction:column;gap:var(--space-2)}
+.error{color:var(--error)}
+ul{list-style:none;padding:0}
+.lead{display:grid;grid-template-columns:80px 1fr 1fr 110px auto auto;gap:var(--space-2);align-items:center;padding:var(--space-4);border-bottom:1px solid var(--border);background:var(--surface);overflow-wrap:anywhere}
+.badge{justify-self:start;padding:2px 12px;border-radius:var(--radius);background:#E3ECF8}.Contacted{background:#FBEFD3}.Won{background:#E0F0E3}
+@media(max-width:700px){.page{padding:var(--space-4)}.lead{grid-template-columns:1fr 1fr}}
